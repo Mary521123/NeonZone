@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NeonZone 霓虹禁区 — 下载与文档</title>
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <main class="wrap">
+    <header>
+      <p class="tag">纯 C++17 / Win32 / 零第三方依赖</p>
+      <h1>霓虹禁区：最后的幸存者</h1>
+      <p class="sub">NEON ZONE: LAST SURVIVOR — 自研渲染器 2D 霓虹射击游戏</p>
+    </header>
+
+    <section class="card">
+      <h2>直接下载</h2>
+      <p>不想自己编译？下载免安装版 EXE，双击即玩，无需运行库。</p>
+      <a class="btn" href="https://github.com/Mary521123/NeonZone/releases/latest">前往 Releases 下载 NeonZone.exe</a>
+    </section>
+
+    <section class="card">
+      <h2>编译并运行</h2>
+      <pre><code>cmake -S . -B build
+cmake --build build
+build\NeonZone.exe</code></pre>
+      <p>也可双击 <code>build.bat</code> 一键编译；或按 README 中的 g++ 命令手动编译。</p>
+    </section>
+
+    <section class="card">
+      <h2>可直接访问的资源</h2>
+      <p><code>public/</code> 目录中的文件会发布到站点根目录，可通过以下地址直接访问：</p>
+      <ul>
+        <li><a href="site.css">site.css</a> — 本页样式（站点根路径 <code>/site.css</code>）</li>
+        <li><a href="README.md">README.md</a> — 资源说明</li>
+        <li><a href="https://raw.githubusercontent.com/Mary521123/NeonZone/main/README.md">仓库 README（raw）</a></li>
+        <li><a href="https://raw.githubusercontent.com/Mary521123/NeonZone/main/src/README.md">源码清单（raw）</a></li>
+      </ul>
+    </section>
+
+    <footer>
+      <a href="https://github.com/Mary521123/NeonZone">GitHub 仓库</a>
+      <span>·</span>
+      <a href="https://github.com/Mary521123/NeonZone/releases">发布历史</a>
+    </footer>
+  </main>
+</body>
+</html>
